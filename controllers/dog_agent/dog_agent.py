@@ -1,4 +1,4 @@
-"""LLM quadruped navigation: a four-legged robot that follows plain-English instructions.
+"""LLM-controlled robot simulation: a four-legged robot that follows plain-English instructions.
 
 You type an objective in the chat window. Claude looks through the robot's four cameras, reads its distance
 sensor and decides the next move. A separate low-level controller (dog.py and gait.py) turns each move into
