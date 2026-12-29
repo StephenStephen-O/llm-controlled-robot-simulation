@@ -1,0 +1,11 @@
+Webots Project File version R2027a
+centralWidgetVisible: 1
+textFiles: -1
+consoles: Console:All:All
+renderingDevicePerspectives: robot dog:camera wide;1;0.3;0;0
+renderingDevicePerspectives: robot dog:depth;0;0.3;0;0
+renderingDevicePerspectives: robot dog:left flank camera;0;0.3;0;0
+renderingDevicePerspectives: robot dog:right flank camera;0;0.3;0;0
+renderingDevicePerspectives: robot dog:rear camera;0;0.3;0;0
+renderingDevicePerspectives: robot dog:left head camera;0;0.3;0;0
+renderingDevicePerspectives: robot dog:right head camera;0;0.3;0;0
