@@ -8,7 +8,7 @@ EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2027a/project
 EXTERNPROTO "../protos/RobotDog.proto"
 
 WorldInfo {
-  title "LLM quadruped navigation: room B"
+  title "LLM-controlled robot simulation: room B"
   basicTimeStep 8
 }
 Viewpoint {
