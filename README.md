@@ -1,4 +1,4 @@
-# LLM Quadruped Navigation
+# LLM-Controlled Robot Simulation
 
 A four-legged robot that follows plain-English instructions in simulation. Claude looks through the robot's cameras, reads its distance sensor and decides each move. A separate controller turns every decision into walking.
 
